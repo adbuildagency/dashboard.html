@@ -3,313 +3,349 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adbuildagency Admin Dashboard</title>
+
+<title>Gautam kumar jha</title>
+
+<meta name="description" content="Join King of Nifty for free daily Nifty & BankNifty analysis.">
 
 <style>
 *{
- box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
+
 body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#080f20;
- color:#fff;
+    font-family:Arial,Segoe UI,sans-serif;
+    background:#f7f9fc;
+    color:#151525;
 }
-header{
- display:flex;
- justify-content:space-between;
- align-items:center;
- padding:20px;
- background:#111c30;
- border-bottom:1px solid #26354d;
+
+.container{
+    width:100%;
+    max-width:460px;
+    margin:auto;
+    padding:35px 16px;
+    text-align:center;
 }
-.logo{
- color:#38bdf8;
- font-size:22px;
- font-weight:bold;
+
+
+/* Online bar */
+
+.online{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:#e8f5e9;
+    color:#218739;
+    padding:8px 20px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
 }
-.layout{
- display:flex;
- min-height:90vh;
+
+.dot{
+    width:8px;
+    height:8px;
+    background:#22c55e;
+    border-radius:50%;
 }
-.sidebar{
- width:240px;
- background:#111c30;
- padding:20px;
+
+
+/* Profile */
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:25px auto 10px;
+    overflow:hidden;
+    border:4px solid white;
+    box-shadow:0 5px 20px #ddd;
 }
-.sidebar button{
- width:100%;
- padding:15px;
- margin-bottom:10px;
- background:#1e293b;
- color:white;
- border:none;
- border-radius:9px;
- text-align:left;
- cursor:pointer;
+
+.profile img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
 }
-.sidebar button:hover{
- background:#2563eb;
+
+
+h1{
+    font-size:23px;
+    margin:12px 0 5px;
+    font-weight:800;
 }
-main{
- flex:1;
- padding:25px;
- min-width:0;
+
+.tag{
+    color:#0066ff;
+    font-weight:bold;
+    font-size:14px;
 }
-.cards{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
- gap:16px;
+
+
+.rating{
+    margin:15px;
+    color:#ff9800;
+    font-size:18px;
 }
+
+
+/* Buttons */
+
+.btn{
+    display:block;
+    background:linear-gradient(135deg,#0066ff,#004dcc);
+    color:white;
+    padding:16px;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:20px 0;
+    box-shadow:0 5px 15px #b8d0ff;
+}
+
+
+/* Stats */
+
+.stats{
+    display:flex;
+    gap:10px;
+    margin:20px 0;
+}
+
 .card{
- padding:22px;
- background:#111c30;
- border:1px solid #26354d;
- border-radius:15px;
+    flex:1;
+    background:white;
+    padding:15px 5px;
+    border-radius:14px;
+    box-shadow:0 3px 10px #eee;
 }
-.card h3{
- color:#94a3b8;
- font-size:14px;
+
+.number{
+    color:#0066ff;
+    font-size:20px;
+    font-weight:bold;
 }
-.card strong{
- color:#38bdf8;
- font-size:32px;
+
+
+/* Content */
+
+.heading{
+    font-size:17px;
+    font-weight:bold;
+    line-height:1.5;
 }
-.panel{
- margin-top:25px;
- padding:25px;
- background:#111c30;
- border-radius:15px;
+
+.heading span{
+    color:#0066ff;
 }
-.logout{
- background:#dc2626;
- color:white;
- border:none;
- padding:12px 20px;
- border-radius:8px;
- cursor:pointer;
+
+.sub{
+    color:#777;
+    margin:10px;
+    font-size:13px;
 }
-.subtitle{
- color:#94a3b8;
+
+
+.alert{
+    background:#fff3e0;
+    color:#e65100;
+    padding:12px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
+    margin:20px 0;
 }
-#app{
- display:none;
+
+
+/* Features */
+
+.feature{
+    background:white;
+    padding:15px;
+    margin:10px 0;
+    border-radius:12px;
+    text-align:left;
+    display:flex;
+    gap:12px;
+    align-items:center;
+    box-shadow:0 2px 8px #eee;
 }
-#status{
- padding:25px;
- text-align:center;
+
+.icon{
+    font-size:22px;
 }
-@media(max-width:700px){
- .layout{
-  display:block;
- }
- .sidebar{
-  width:100%;
- }
- main{
-  padding:15px;
- }
- .logo{
-  font-size:17px;
- }
+
+
+/* Footer */
+
+.ads{
+    margin-top:35px;
+    padding:18px;
+    border-top:1px solid #ddd;
+    font-size:13px;
+    color:#777;
 }
+
+.ads a{
+    color:#0066ff;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.disclaimer{
+    margin-top:20px;
+    font-size:10px;
+    color:#999;
+    line-height:1.5;
+}
+
 </style>
+
 </head>
+
 
 <body>
 
-<div id="status">Checking login...</div>
+<div class="container">
 
-<div id="app">
 
-<header>
- <div class="logo">ADBUILDAGENCY</div>
- <button class="logout" id="logout">
- Logout
- </button>
-</header>
+<div class="online">
+<span class="dot"></span>
+5,947 Traders Online Now
+</div>
 
-<div class="layout">
 
-<aside class="sidebar">
+<div class="profile">
+<img src="https://i.ibb.co/4Rchbvc4/a7doq4n8-POYif-NSsnv3r-SAfey-Ewo-I3cis1f5-Nu-KGZNK3j-Eb-Dn-Of-Dd-Cq9awk7-UWL2-HTen-Ufwlw-JC5w-Ci-Buvk-Mo.jpg" alt="CA Nitin Murarka">
+</div>
 
-<button onclick="showPage('Dashboard')">
- Dashboard
-</button>
 
-<button onclick="showPage('Manage Clients')">
- Manage Clients
-</button>
+<h1>GAUTAM KUMAR JHA</h1>
 
-<button onclick="showPage('Telegram Bots')">
- Telegram Bots
-</button>
+<div class="tag">
+🏆 India's No.1 Stock Market Channel
+</div>
 
-<button onclick="showPage('Meta Pixels')">
- Meta Pixels
-</button>
 
-<button onclick="showPage('Tracking Links')">
- Tracking Links
-</button>
+<div class="rating">
+★★★★★
+<br>
+<small style="color:#777">
+4.9/5 (2340 Reviews)
+</small>
+</div>
 
-<button onclick="showPage('Reports')">
- Reports
-</button>
 
-<button onclick="showPage('Settings')">
- Settings
-</button>
 
-</aside>
+<a class="btn" href="https://t.me/+CwmkFM-WNmU5OWQ1">
+Join Free Telegram Channel →
+</a>
 
-<main>
 
-<h1 id="pageTitle">Admin Dashboard</h1>
 
-<p class="subtitle">
- Smart Telegram & Meta Ads Tracking
-</p>
-
-<p id="userEmail"></p>
-
-<div id="overview">
-
-<div class="cards">
+<div class="stats">
 
 <div class="card">
-<h3>Total Clients</h3>
-<strong id="clients">--</strong>
+<div class="number">50K+</div>
+Members
 </div>
 
 <div class="card">
-<h3>Total Clicks</h3>
-<strong id="clicks">--</strong>
+<div class="number">5+</div>
+Years
 </div>
 
 <div class="card">
-<h3>Telegram Join Requests</h3>
-<strong id="joins">--</strong>
-</div>
-
-<div class="card">
-<h3>Meta Lead Events</h3>
-<strong id="leads">--</strong>
-</div>
-
-<div class="card">
-<h3>Conversion Rate</h3>
-<strong id="rate">--</strong>
-</div>
-
-<div class="card">
-<h3>Active Bots</h3>
-<strong id="bots">--</strong>
+<div class="number">95%</div>
+Accuracy
 </div>
 
 </div>
 
+
+
+<div class="heading">
+Get <span>FREE Daily Calls</span><br>
+for NIFTY, BANKNIFTY & SENSEX
 </div>
 
-<div class="panel">
-<h2 id="panelTitle">
- Recent Tracking Activity
-</h2>
-<p id="panelText" class="subtitle">
- Database connection pending.
-</p>
+
+<div class="sub">
+Join thousands of traders getting daily market analysis
 </div>
 
-</main>
-</div>
+
+<div class="alert">
+🔥 Limited FREE Access Available
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
+
+<div class="feature">
+<div class="icon">📊</div>
+Daily Nifty & BankNifty Levels
+</div>
+
+
+<div class="feature">
+<div class="icon">🎓</div>
+Educational Market Analysis
+</div>
+
+
+<div class="feature">
+<div class="icon">👥</div>
+50,000+ Subscribers Community
+</div>
+
+
+<a class="btn" href="https://t.me/+CwmkFM-WNmU5OWQ1">
+Join Free Telegram Channel →
+</a>
+
+
+
+<div class="disclaimer">
+
+<strong>Disclaimer:</strong><br>
+This channel is for educational purposes only.
+Trading involves market risk. Please consult your financial advisor before making investment decisions.
+
+</div>
+
+
+
+<div class="ads">
+
+🔥 Powered by
+
+<a href="https://t.me/+3XoqJNLxYHswNTc1">
+ADSBUILD AGENCY
+</a>
+
+</div>
+
+
+</div>
+<!-- Meta Pixel Code -->
 <script>
-
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-
-const SUPABASE_KEY = "YOUR_PUBLISHABLE_KEY";
-
-const statusBox = document.getElementById("status");
-
-let client;
-
-async function checkLogin(){
-
- try{
-
-  client = window.supabase.createClient(
-   SUPABASE_URL,
-   SUPABASE_KEY
-  );
-
-  const {data,error} =
-   await client.auth.getUser();
-
-  if(error || !data.user){
-   window.location.replace("./index.html");
-   return;
-  }
-
-  document.getElementById("userEmail")
-   .textContent = data.user.email;
-
-  statusBox.style.display = "none";
-
-  document.getElementById("app")
-   .style.display = "block";
-
- }catch(error){
-
-  statusBox.textContent =
-   "Connection error. Check Supabase settings.";
-
- }
-
-}
-
-function showPage(name){
-
- document.getElementById("pageTitle")
-  .textContent = name;
-
- document.getElementById("overview")
-  .style.display =
-   name === "Dashboard" ? "block" : "none";
-
- document.getElementById("panelTitle")
-  .textContent =
-   name === "Dashboard"
-   ? "Recent Tracking Activity"
-   : name;
-
- document.getElementById("panelText")
-  .textContent =
-   "Module connection pending.";
-
-}
-
-document.getElementById("logout")
-.addEventListener("click",async function(){
-
- if(!client) return;
-
- const {error} = await client.auth.signOut();
-
- if(error){
-  alert("Logout failed. Try again.");
-  return;
- }
-
- window.location.replace("./index.html");
-
-});
-
-checkLogin();
-
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2230186737578673');
+fbq('track', 'PageView');
 </script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2230186737578673&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 
 </body>
 </html>
